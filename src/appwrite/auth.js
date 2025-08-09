@@ -1,6 +1,6 @@
 import conf from '../conf/conf'
 import { Client, Account, ID } from "appwrite";
-
+//Create client and peform functions like login and logout
 export class AuthService{
     client= new Client();
     account;
@@ -14,7 +14,7 @@ export class AuthService{
 
     async createAccount({email, password, name}){
         try {
-            const userAccount=await this.account.create(ID.unique(), email,password,name)
+            const userAccount = await this.account.create(ID.unique(), email,password,name)
             if(userAccount)
                 this.login(email, password);
             else
