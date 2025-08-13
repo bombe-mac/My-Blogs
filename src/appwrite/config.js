@@ -1,6 +1,7 @@
 import conf from '../conf/conf.js'
 import { Client, ID, Databases, Storage, Query} from "appwrite"
-
+//Help to perform services like adding, updating, deleting post
+//Also perform similar tasks for the files
 export class Service{
     client = new Client();
     databases;

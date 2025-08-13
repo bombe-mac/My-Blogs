@@ -1,7 +1,14 @@
-import Footer from "./Footer";
-import Header from './Header'
-
+import Footer from "./Footer/Footer";
+import Header from "./Header/Header";
+import Container from "./Container/Container";
+import Logo from "./Logo/Logo";
+import Input from "./Input"
+import Button from "./Button"
 export {
     Header,
-    Footer
+    Footer, 
+    Container,
+    Logo,
+    Input,
+    Button
 }
