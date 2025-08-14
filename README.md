@@ -1,4 +1,4 @@
-# 📰 Blog CMS 
+# 📰 Blog CMS(completing soon...)
 
 A **full-featured Blog Content Management System (CMS)** built with **React.js**, **Tailwind CSS**, **React Router**, and **Redux Toolkit**.  
 Includes **user authentication** and complete CRUD (Create, Read, Update, Delete) functionality for managing blog posts.
