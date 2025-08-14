@@ -1,12 +1,40 @@
-# React + Vite
+# 📰 Blog CMS 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A **full-featured Blog Content Management System (CMS)** built with **React.js**, **Tailwind CSS**, **React Router**, and **Redux Toolkit**.  
+Includes **user authentication** and complete CRUD (Create, Read, Update, Delete) functionality for managing blog posts.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- 🔑 **User Authentication** – Secure login & registration system.
+- 📝 **Create, Edit, Delete Posts** – Full CRUD functionality.
+- 📄 **Post Listing & Details** – Organized and responsive blog pages.
+- 🔍 **Dynamic Routing** – Powered by React Router.
+- 📱 **Responsive UI** – Optimized for desktop and mobile.
+- ⚡ **Global State Management** – Redux Toolkit for predictable state handling.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+- **React.js** – UI development with components.
+- **Tailwind CSS** – Utility-first CSS for responsive design.
+- **React Router** – Client-side routing for page navigation.
+- **Redux Toolkit** – Efficient and scalable state management.
+
+---
+
+## 📦 Installation & Setup
+
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+# 2️⃣ Install dependencies
+npm install
+
+# 3️⃣ Run locally
+npm start
+
+# 4️⃣ Build for production
+npm run build
